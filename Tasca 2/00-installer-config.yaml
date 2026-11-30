@@ -1,6 +1,6 @@
 network:
   version: 2
-  renderer:
+  renderer: network
   ethernets:
     enps03:
       dhcp4: true
