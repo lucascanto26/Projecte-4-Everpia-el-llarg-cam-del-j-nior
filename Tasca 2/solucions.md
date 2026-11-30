@@ -47,4 +47,9 @@ __Part 4: Recuperar versions anteriors (commits) del repositori__
 
 Editarem l'arxiu 00-installer-config.yaml i modificarem el valor de dhcp4 a false i afegirem una un configuració estàtica a la interfície enps03:
 
-![modificació arxiu]
+![modificació arxiu](/Tasca%202/img/Captura%20de%20pantalla%202026-11-30%20160646.png)
+
+Ara editem per afegir a enp0s8:
+
+![modificació enp0s8](/Tasca%202/img/Captura%20de%20pantalla%202026-11-30%20160759.png)
+
