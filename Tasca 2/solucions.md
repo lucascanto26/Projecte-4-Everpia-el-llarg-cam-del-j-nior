@@ -40,5 +40,11 @@ Estat del repositori:
 ![git status](/Tasca%202/img/Captura%20de%20pantalla%202026-11-30%20155217.png)
 
 Desfem els canvis del fitxer.yaml:
-!
 
+![descartar canvis](/Tasca%202/img/Captura%20de%20pantalla%202026-11-30%20160412.png)
+
+__Part 4: Recuperar versions anteriors (commits) del repositori__
+
+Editarem l'arxiu 00-installer-config.yaml i modificarem el valor de dhcp4 a false i afegirem una un configuració estàtica a la interfície enps03:
+
+![modificació arxiu]
