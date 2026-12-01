@@ -7,12 +7,18 @@ Hem creat el següent plan bàsic amb les tasques d'aquest projecte al backlog:
 Com compartirem el nostre link haurem de posar el kanban en format public:
 ![compartició kanban](/Tasca%201/img/Captura%20de%20pantalla%202026-11-13%20173842.png)
 
-Primera setmana de simulació:
+### Primera setmana de simulació:
 
 ![primera setmana feta](/Tasca%201/img/Captura%20de%20pantalla%202026-11-13%20173718.png)
 
-Segona setmana de simulació:
-![segona setmana](/Tasca%201/img/image%20(2).png)
+### Segona setmana de simulació:
+
+![segona setmana](/Tasca%201/img/Captura%20de%20pantalla%202026-12-01%20165832.png)
+
+### Tercera setmana de simulació: 
+
+![tercerasetmana](/Tasca%201/img/Captura%20de%20pantalla%202026-12-01%20165951.png)
+
 
 
 
