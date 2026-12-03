@@ -29,13 +29,41 @@ Aquesta estructura es comporta com un RAID 1, ja que manté una còpia de la inf
 Aquest model és similar a un RAID 5, ja que utilitza un disc per emmagatzemar la informació de paritat. Requereix de tres discs físics i permet que un d'ells falli sense perdre la informació. En cas de fallada d'un disc, el sistema indica que hi ha un disc amb problemes i comença a reconstruir la informació quan s'afegeix un nou disc al grup.
 
 Són necessaris els tres discos, per tant, prèviament, cal tornar a connectar el segon disc que s'havia desconnectat. Un cop connectat, es pot crear un espai d'emmagatzematge amb paritat, indicant el nom i la lletra de unitat, així com la mida del volum.
+
 ![crear paridad](/Tasca%204/img/Captura%20de%20pantalla%202026-12-02%20183037.png)
 
 ### Espai d'emmagatzematge mirall triple
 
 Aquest model és similar a un RAID 1, però amb més tolerància a fallades ja que suporta errors en dos discos, ja que manté tres còpies de la informació. Requereix de cinc discos físics i es basa en la tecnologia de "cluster quantum". En cas de fallada d'un disc, el sistema indica que hi ha un disc amb problemes i comença a reconstruir la informació quan s'afegeix un nou disc al grup.
 
-![miralltriple](/Tasca%204/img/Captura%20de%20pantalla%202026-12-02%20183440.png)
+![miralltriple](/Tasca%204/img/Captura%20de%20pantalla%202026-12-03%20170626.png)
+
+### Estats dels volums:
+
+__Volum mirall doble:__
+
+![mirall doble](/Tasca%204/img/Captura%20de%20pantalla%202026-12-03%20174808.png)
+
+__Volum paridad:__
+
+![PARIDAD](/Tasca%204/img/Captura%20de%20pantalla%202026-12-03%20175032.png)
+
+__Volum mirall triple:__
+
+![mirall triple](/Tasca%204/img/Captura%20de%20pantalla%202026-12-03%20174507.png)
+
+# Demostració de la Gestió i Manteniment
+
+
+Per Consola:
+
+![get-storagepool](/Tasca%204/img/Captura%20de%20pantalla%202026-12-03%20173749.png)
+
+![get-physicalpoll](/Tasca%204/img/Captura%20de%20pantalla%202026-12-03%20173856.png)
+
+
+
+
 
 
 
