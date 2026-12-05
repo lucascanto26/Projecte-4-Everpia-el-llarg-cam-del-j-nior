@@ -19,6 +19,9 @@ Com compartirem el nostre link haurem de posar el kanban en format public:
 
 ![tercerasetmana](/Tasca%201/img/Captura%20de%20pantalla%202026-12-01%20165951.png)
 
+### Dia 4 de desembre final de projecte:
+![ultimdia](/Tasca%201/img/Captura%20de%20pantalla%202026-12-05%20132227.png)
+
 
 
 
